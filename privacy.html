@@ -24,7 +24,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Free Kick Blast — Last updated: September 5, 2026</p>
+<p class="sub">Free Kick Blast — Last updated: December 23, 2026</p>
 
 <p>Free Kick Blast ("the app") is developed by Cleoworks. This policy explains
 which information the app processes, why, and who else is involved.</p>
@@ -34,16 +34,16 @@ which information the app processes, why, and who else is involved.</p>
 or any other detail that identifies you. Your game progress stays on your
 device. The app does show advertising, and that is the only
 feature that sends anything off your device — described in full below. The
-app can also send you an optional daily reminder, which is created on your
+app can also send you an optional reminder, which is created on your
 device and sent to no one.</p>
 
 <h2>1. Game progress (stays on your device)</h2>
 <p>The app stores the following locally, using standard Android app storage:</p>
 <ul>
   <li>Campaign progress and star ratings per level</li>
-  <li>Best scores for Endless and Daily modes</li>
+  <li>Best score for Endless mode and for today's Daily Run</li>
+  <li>Your Weekly Cup days, trophies and rewards</li>
   <li>Unlocked player kits and ball skins, and your current selection</li>
-  <li>Daily streak, completed daily challenges and perfect-daily count</li>
   <li>Play statistics used for unlocks: goals scored, curve goals,
       knuckleball goals and perfect strikes</li>
   <li>Which world hints and the onboarding coach you have already seen</li>
@@ -51,6 +51,11 @@ device and sent to no one.</p>
 </ul>
 <p>This data is not personally identifiable, is never uploaded to us, and is
 deleted when you uninstall the app.</p>
+<p>If you tap "Challenge a friend", the app creates a picture with your score
+and opens your device's share menu. You choose the app and the recipient;
+we do not receive the picture, the recipient or whether you shared it. To
+unlock a ball skin, the app remembers on your device only that you picked an
+app in that menu, not which one.</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
 <p>The app shows two kinds of ads: optional rewarded videos, which you choose
@@ -77,13 +82,23 @@ Policy</a>.</p>
     Switzerland</strong>, a consent dialog appears before personalised ads are
     used. If you decline, the app still works and still shows ads, but they are
     non-personalised.</li>
+  <li><strong>On iOS</strong>, the system also asks separately for permission to
+    use the device's advertising identifier (App Tracking Transparency). You can
+    decline, and you can change the answer at any time under
+    <em>Settings → Privacy &amp; Security → Tracking</em>. If you decline, the
+    app works exactly the same and still shows ads, but they are
+    non-personalised.</li>
   <li><strong>On any device</strong>, you can reset or delete your advertising
     ID at any time under
     <em>Settings → Privacy → Ads</em> (the exact path varies by manufacturer).
     Deleting it stops personalised advertising system-wide.</li>
 </ul>
+<p>On iOS, Apple's SKAdNetwork may additionally tell an advertising network
+that an install followed one of its ads. This measurement is performed by
+Apple, is limited to aggregated, non-personal information, and happens whether
+or not you allow tracking.</p>
 
-<h2>3. In-app purchases (Google Play Billing)</h2>
+<h2>3. In-app purchases (Google Play Billing / Apple App Store)</h2>
 <p>The app offers a single one-off purchase. It unlocks every ball skin and
 player kit and turns off the full-screen ads shown between levels. Optional
 rewarded videos remain available, because watching one is your choice and
@@ -93,18 +108,23 @@ skips waiting time, it does not replace the game, and stars themselves cannot
 be bought. No gameplay advantage is ever sold. If you buy, the app stops
 requesting full-screen ads for you, so no advertising data is collected for
 those.</p>
-<p>Purchases are processed by Google Play Billing. We never see or receive your
-payment details; Google handles payment entirely. The app asks Google which
-products you own and stores only that answer on your device &mdash; a single
-yes-or-no flag. No purchase data is sent anywhere else, and no third-party
-purchase service is involved.</p>
+<p>After a completed campaign level you may occasionally be offered a locked
+ball or kit to try out for the next few levels in exchange for watching an
+optional rewarded video. Nothing is unlocked permanently, the choice is always
+yours, and declining changes nothing about the game.</p>
+<p>Purchases are processed by the store you installed the app from &mdash; Google
+Play Billing on Android, the Apple App Store (StoreKit) on iOS. We never see or
+receive your payment details; the store handles payment entirely. The app asks
+the store which products you own and stores only that answer on your device
+&mdash; a single yes-or-no flag. No purchase data is sent anywhere else, and no
+third-party purchase service is involved.</p>
 
-<h2>4. Daily reminder (on your device only)</h2>
-<p>After you finish a daily challenge for the first time, the app asks whether
-it may send you a reminder. If you allow it, a single local notification is
-scheduled for the next day. It is created by the app on your device, contains
-only your daily streak, and is never sent over the internet — no server, ours
-or anyone else's, is involved.</p>
+<h2>4. Reminder (on your device only)</h2>
+<p>After you complete a world in the campaign for the first time, the app asks
+whether it may send you a reminder. If you allow it, a single local
+notification is scheduled. It is created by the app on your device, contains
+only your campaign progress, and is never sent over the internet — no server,
+ours or anyone else's, is involved.</p>
 <p>You can decline the request or turn notifications off at any time in your
 device settings; the app keeps working exactly the same. If you decline, no
 reminder is ever scheduled.</p>
@@ -120,10 +140,16 @@ reminder is ever scheduled.</p>
       <td>Your rating and review text, entered in Google's own card and handled
       entirely by Google. We receive nothing &mdash; not even whether the card
       was shown.</td></tr>
+  <tr><td>Apple (iOS only)</td><td>Processing purchases, install measurement,
+      showing the rating card</td>
+      <td>Purchase transaction, handled entirely by Apple; aggregated
+      SKAdNetwork install measurement; your rating and review text, entered in
+      Apple's own card. We receive nothing beyond whether a product is
+      owned.</td></tr>
 
 </table>
 <p>There are no analytics or crash-reporting SDKs in the app, and no data is
-sold or shared for any purpose beyond the three listed above.</p>
+sold or shared for any purpose beyond those listed above.</p>
 
 <h2>6. Legal basis (EU/EEA, GDPR)</h2>
 <ul>
@@ -140,20 +166,23 @@ holds no account and no identifying data, requests about advertising data are
 best directed to Google using the links above.</p>
 
 <h2>7. Permissions</h2>
+<p>The list below applies to the Android version. iOS does not use a permission
+list of this kind: the only thing the app asks you for is tracking permission
+(section 2) and, optionally, notifications (section 4).</p>
 <ul>
   <li><strong>Internet:</strong> loading ads and validating purchases. The game
     itself is fully playable offline.</li>
   <li><strong>Vibration:</strong> haptic feedback when you shoot or score.</li>
   <li><strong>Advertising ID:</strong> ad delivery and measurement, as
     described in section 2.</li>
-  <li><strong>Notifications:</strong> the optional daily reminder described
-  in section 4. Only requested after your first completed daily challenge,
-  and only if you agree.</li>
+  <li><strong>Notifications:</strong> the optional reminder described in
+  section 4. Only requested after your first completed campaign world, and
+  only if you agree.</li>
   <li><strong>Run at startup, wake lock, background scheduling:</strong>
   required by Android so a reminder you allowed still arrives after a
   restart. They are used for nothing else.</li>
-  <li><strong>Billing:</strong> reserved for the in-app purchases described
-  in section 3. No purchase is offered in the current version.</li>
+  <li><strong>Billing:</strong> the one-off in-app purchase described in
+  section 3.</li>
   <li><strong>Network state:</strong> checked by the advertising library
   before it requests an ad.</li>
 </ul>
